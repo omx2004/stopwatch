@@ -1,0 +1,67 @@
+body {
+    background-color: #121212;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.stopwatch-card {
+    background: #1e1e1e;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    text-align: center;
+    width: 320px;
+}
+
+#display {
+    font-size: 3rem;
+    font-weight: bold;
+    font-variant-numeric: tabular-nums;
+    margin: 20px 0;
+    color: #00e676;
+}
+
+#display small { font-size: 1.5rem; color: #888; }
+
+.controls {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+#startStopBtn { background: #00e676; color: #121212; }
+#lapBtn { background: #2979ff; color: white; }
+#resetBtn { background: #ff5252; color: white; }
+
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+#lapsList {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    max-height: 150px;
+    overflow-y: auto;
+    border-top: 1px solid #333;
+}
+
+.lap-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 10px;
+    border-bottom: 1px solid #222;
+    font-size: 0.9rem;
+}
